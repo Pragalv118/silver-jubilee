@@ -452,7 +452,7 @@ footer{text-align:center;padding:30px 16px 120px}
       <a class="btn" id="wa-no" href="#rsvp" rel="noopener"><span class="en">Sorry, I can't come</span><span class="ne">माफ गर्नुहोला, आउन सक्दिनँ</span></a>
     </div>
     <p class="thanks" id="thanks" hidden aria-live="polite"><span class="en">Thank you! Please press send in WhatsApp. We'll reply with the time and venue.</span><span class="ne">धन्यवाद! WhatsApp मा सन्देश पठाउनुहोला। हामी समय र स्थानको विवरण पठाउनेछौं।</span></p>
-    <p class="small" style="text-align:center;margin:0"><span class="en">Opens WhatsApp with your reply ready to send to Pragalv.</span><span class="ne">हजुरको जवाफ तयार भएर WhatsApp खुल्नेछ, प्रगल्भलाई पठाउनुहोला।</span></p>
+    <p class="small" style="text-align:center;margin:0"><span class="en">Opens WhatsApp with your reply ready to send to Prasam.</span><span class="ne">हजुरको जवाफ तयार भएर WhatsApp खुल्नेछ, प्रसमलाई पठाउनुहोला।</span></p>
   </form>
  </div>
 </section>
@@ -469,7 +469,7 @@ footer{text-align:center;padding:30px 16px 120px}
 <script>
 {
 const EVENT = Date.UTC(2026, 11, 12, 18, 15); // 13 Dec 2026, 00:00 Nepal time
-const RSVP_PHONE = "9779824307956";          // Pragalv, WhatsApp
+const RSVP_PHONE = "9779845766662";          // Prasam, WhatsApp
 const BPM = 100, DRUMS_IN = 4 * 8 * 60 / BPM; // song.mp3: drums enter after 4 cycles
 const root = document.documentElement, $ = id => document.getElementById(id);
 const ND = "०१२३४५६७८९", toNe = s => String(s).replace(/\d/g, d => ND[d]);
@@ -883,7 +883,7 @@ function frame(t){
 if (!reduce) requestAnimationFrame(frame);
 else { size(); buildStep(); addEventListener("scroll", buildStep, {passive:true}); }
 
-/* ================= RSVP: WhatsApp to Pragalv ================= */
+/* ================= RSVP: WhatsApp to Prasam ================= */
 let guests = 1;
 const gc = $("gc"), nm = $("nm"), msg = $("msg");
 function buildMsg(yes = true){
@@ -891,10 +891,10 @@ function buildMsg(yes = true){
   gc.textContent = num(guests);
   let t;
   if (ne){
-    t = `नमस्ते प्रगल्भ! म ${name || "—"}।\nकिशोर र पूजाको पच्चीसौं वैवाहिक वर्षगाँठ (२०८३ मंसिर २७) को निमन्त्रणाको लागि धन्यवाद।\n` + (yes ? `म अवश्य आउँछु। जम्मा पाहुना: ${toNe(guests)} जना।` : "माफ गर्नुहोला, म आउन सक्दिनँ।");
+    t = `नमस्ते प्रसम! म ${name || "—"}।\nकिशोर र पूजाको पच्चीसौं वैवाहिक वर्षगाँठ (२०८३ मंसिर २७) को निमन्त्रणाको लागि धन्यवाद।\n` + (yes ? `म अवश्य आउँछु। जम्मा पाहुना: ${toNe(guests)} जना।` : "माफ गर्नुहोला, म आउन सक्दिनँ।");
     if (wish) t += `\nशुभकामना: ${wish}`;
   } else {
-    t = `Hello Pragalv! This is ${name || "—"}.\nThank you for the invitation to Kishor & Pooja's 25th anniversary (13 Dec 2026).\n` + (yes ? `I'll be there. Total guests: ${guests}.` : "Sorry, I won't be able to come.");
+    t = `Hello Prasam! This is ${name || "—"}.\nThank you for the invitation to Kishor & Pooja's 25th anniversary (13 Dec 2026).\n` + (yes ? `I'll be there. Total guests: ${guests}.` : "Sorry, I won't be able to come.");
     if (wish) t += `\nWish: ${wish}`;
   }
   return t;
